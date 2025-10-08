@@ -1,6 +1,6 @@
 # Pink Byte💖
 
-// Versão 0.3.2: Esta atualização traz pequenas melhorias e ajustes no Pink Byte, incluindo melhorias nas paletas de cores para algumas linguagens e uma experiência de leitura ainda mais suave. Cada detalhe foi pensado para manter seu código organizado, legível e cheio de delicadeza!// 
+// Versão 0.4.0: Esta atualização traz pequenas melhorias e ajustes no Pink Byte, incluindo melhorias nas paletas de cores para algumas linguagens e uma experiência de leitura ainda mais suave. Cada detalhe foi pensado para manter seu código organizado, legível e cheio de delicadeza!// 
 
 
 **Pink Byte** é um tema de cores suaves e delicadas para Visual Studio Code, com inspirações em tons de rosa, lilás e lavanda, feito para proporcionar uma experiência de codificação agradável, fofa e relaxante! A ideia principal é que ele não deixe a vista cansada após algumas horas codando e ainda sim, ideal para quem gosta de um visual claro e "soft", mas com uma boa legibilidade, contraste e destaque para diferentes elementos do seu código!!💖
