@@ -1,0 +1,37 @@
+{
+  "name": "pink-byte",
+  "displayName": "Pink Byte",
+  "description": "Tons suaves de rosa para programar com estilo e conforto visual! Design aprimorado para melhor UX/UI.",
+  "version": "0.4.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "img/PinkByteICON.png",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pink Byte",
+        "uiTheme": "vs",
+        "path": "./themes/PinkByte-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mari4hs/Pink-Byte-Theme-Color-VsCode"
+  },
+  "keywords": [
+    "theme",
+    "pink",
+    "soft",
+    "pastel",
+    "delicate",
+    "ux",
+    "ui",
+    "color-theme"
+  ],
+  "publisher": "mari4hs"
+}
